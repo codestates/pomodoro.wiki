@@ -2,6 +2,8 @@
 - [팀](https://github.com/codestates/pink-devsaurus/wiki/Team-introduction)
   - [Worklog](https://github.com/codestates/pink-devsaurus/wiki/Team-introduction)
   - [Team Rule](#)
+    - [Commit convention](https://github.com/codestates/pink-devsaurus/wiki/Commit-Convention)
+
 - [기획](#)
   - [Requirements](https://github.com/codestates/pink-devsaurus/wiki/Requirements)
   - [DB schema](https://github.com/codestates/pink-devsaurus/wiki/DB-Schema)
