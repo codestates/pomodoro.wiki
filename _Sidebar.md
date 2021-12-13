@@ -1,8 +1,10 @@
 - [홈](https://github.com/codestates/pink-devsaurus/wiki)
 - [팀](https://github.com/codestates/pink-devsaurus/wiki/Team-introduction)
   - [Worklog](https://github.com/codestates/pink-devsaurus/wiki/Team-introduction)
-  - [Team Rule](#)
-    - [Commit convention](https://github.com/codestates/pink-devsaurus/wiki/Commit-Convention)
+  - <details><summary>Team Rules</summary><p>
+
+      - [Commit convention](https://github.com/codestates/pink-devsaurus/wiki/Commit-Convention)
+    </p></details>
 
 - [기획](#)
   - [Requirements](https://github.com/codestates/pink-devsaurus/wiki/Requirements)
