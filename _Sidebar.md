@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/pink-devsaurus/wiki)
 - [팀](https://github.com/codestates/pink-devsaurus/wiki/Team-introduction)
-  - [Worklog](#)
+  - [Worklog](https://github.com/codestates/pink-devsaurus/wiki/Team-introduction)
   - [Team Rule](#)
 - [기획](#)
   - [Requirements](https://github.com/codestates/pink-devsaurus/wiki/Requirements)
