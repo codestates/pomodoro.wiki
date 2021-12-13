@@ -1,8 +1,13 @@
+<details>
+  <summary>김경봉</summary>
+  - Github ID:
+  - Position:
+  - Stack:
+  - Contributions:
+     * 1
+     * 2
+</details>
 
-김경봉
 
-오카무라카에
 
-최민석
 
-최민우
