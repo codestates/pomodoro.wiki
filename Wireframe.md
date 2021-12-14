@@ -1,20 +1,3 @@
 # Wireframe
 
-## 메인페이지
-
-## 마이페이지
- - 기본
- - 수정
-
-## 로그인
- - 실패 시
-
-## 회원가입
- - 회원가입 절차
- - 회원가입 완료
-
-## 게시판 목록
-
-## 게시판 글
-
-## 로딩페이지
+[와이어프레임 확인](https://www.figma.com/file/zKwiJLbf2lH1r3UIKZ0CtV/Pink-devsaurus?node-id=0%3A1)
