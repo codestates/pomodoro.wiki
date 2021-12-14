@@ -1,8 +1,7 @@
 # Prototype
 
 ## Overview
-https://user-images.githubusercontent.com/11373428/145932548-2031c7e0-07db-4817-809f-15956429ee2f.mp4
-
+[Figma에서 Prototype 확인하기](https://www.figma.com/proto/zKwiJLbf2lH1r3UIKZ0CtV/Pink-devsaurus?node-id=1%3A2&starting-point-node-id=1%3A2&scaling=scale-down-width)
 
 ## 메인페이지
 ![](https://github.com/krim45/devsaurus/blob/main/prototype/main.JPG)
