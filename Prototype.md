@@ -4,7 +4,6 @@
 https://user-images.githubusercontent.com/11373428/145932548-2031c7e0-07db-4817-809f-15956429ee2f.mp4
 
 
-
 ## 메인페이지
 ![](https://github.com/krim45/devsaurus/raw/main/main.JPG)
 
