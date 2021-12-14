@@ -17,9 +17,7 @@ https://user-images.githubusercontent.com/11373428/145932548-2031c7e0-07db-4817-
  ![로그인](https://github.com/krim45/devsaurus/raw/main/login.JPG)
 
 ## 회원가입
- - 회원가입 절차
-![](https://github.com/krim45/devsaurus/raw/main/sign_up.JPG)
- - 회원가입 완료
+![회원가입 절차](https://github.com/krim45/devsaurus/raw/main/sign_up.JPG)
 
 ## 게시판 글
 ![글 읽기](https://github.com/krim45/devsaurus/raw/main/read.JPG)
