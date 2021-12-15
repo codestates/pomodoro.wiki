@@ -16,7 +16,7 @@
 
     - Github ID: kaehehehe
     - Position: Frontend
-    - Stack: Java Script(React)
+    - Stack: JavaScript(React)
     - Contributions:
        * 1
        * 2
