@@ -1,6 +1,8 @@
 # 프로젝트 소개
 
 ## LOGO
+![](https://github.com/exxocism/exxo-file-share/raw/master/Wireframe/pinkDevelopSaurus.png)
+
 
 ## About
 
