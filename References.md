@@ -1,3 +1,11 @@
+# [StyleGuide]References
+
+|Topic|URL|
+|-----------|--------------|
+|Google Style Guide|https://google.github.io/styleguide/jsguide.html|
+|Prettier Options DOCS| https://prettier.io/docs/en/options.html|
+|ESLint Configuring ESLint|https://eslint.org/docs/user-guide/configuring/|
+
 # [UI/UX]References
 
 |Topic|URL|
