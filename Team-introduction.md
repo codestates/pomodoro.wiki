@@ -14,9 +14,9 @@
 <details>
   <summary>오카무라카에</summary>
 
-    - Github ID:
-    - Position:
-    - Stack:
+    - Github ID: kaehehehe
+    - Position: Frontend
+    - Stack: Java Script(React)
     - Contributions:
        * 1
        * 2
