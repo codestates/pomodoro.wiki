@@ -29,10 +29,13 @@
 
     - Github ID: exxocism
     - Position: full stack ( frontend -> backend )
-    - Stack: Javascript
+    - Stack: Javascript (React, Node.JS)
     - Contributions: 
-       * 1 : 
-       * 2 : 
+       * 1 : 프론트엔드 / `Loading` 컴포넌트 작성
+       * 2 : 프론트엔드 / `Editor` 컴포넌트 작성
+       * 3 : 프론트엔드 / `Write` 컴포넌트 작성
+       * 4 : 문서화 / `API` 문서화
+       * 5 : 백엔드 / `User` 컨트롤러 코드
 </details>
 
 <br /> 
