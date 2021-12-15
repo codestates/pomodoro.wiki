@@ -9,6 +9,7 @@
 - [기획](#)
   - [Requirements](https://github.com/codestates/pink-devsaurus/wiki/Requirements)
   - [DB schema](https://github.com/codestates/pink-devsaurus/wiki/DB-Schema)
+  - [Architecture diagram](https://github.com/codestates/pink-devsaurus/wiki/Architecture-Diagram)
   - [Prototype](https://github.com/codestates/pink-devsaurus/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/pink-devsaurus/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/pink-devsaurus/wiki/UI-Design)
