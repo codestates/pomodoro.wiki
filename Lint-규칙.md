@@ -1,4 +1,3 @@
-- `google style guide` 를 따릅니다.
 - semistandard 를 따릅니다.
 - `Prettier`를 사용합니다.
 
