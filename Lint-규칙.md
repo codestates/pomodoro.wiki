@@ -1,5 +1,6 @@
 - `google style guide` 를 따릅니다.
 - semistandard 를 따릅니다.
+- Prettier를 사용합니다.
 
 ### 주요 규칙
 
