@@ -1,9 +1,9 @@
 <details>
   <summary>김경봉</summary>
 
-    - Github ID:
-    - Position:
-    - Stack:
+    - Github ID: krim45
+    - Position: Frontend
+    - Stack: HTML, CSS, JavaScript, React
     - Contributions:
        * 1
        * 2
