@@ -27,12 +27,12 @@
 <details>
   <summary>최민우</summary>
 
-    - Github ID:
-    - Position:
-    - Stack:
-    - Contributions:
-       * 1
-       * 2
+    - Github ID: exxocism
+    - Position: full stack ( frontend -> backend )
+    - Stack: Javascript
+    - Contributions: 
+       * 1 : 
+       * 2 : 
 </details>
 
 <br /> 
