@@ -14,5 +14,4 @@
   - [UI Design](https://github.com/codestates/pink-devsaurus/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/pink-devsaurus/wiki/Final-App-Screen)
   - [API](https://github.com/codestates/pink-devsaurus/wiki/API-Documents)
-  - [FlowChart](https://github.com/codestates/pink-devsaurus/wiki/Flow-Chart)
   - [기술 레퍼런스](https://github.com/codestates/pink-devsaurus/wiki/References)
