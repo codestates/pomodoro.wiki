@@ -3,7 +3,7 @@
 
     - Github ID: krim45
     - Position: Frontend
-    - Stack: HTML, CSS, JavaScript, React
+    - Stack: JavaScript, React
     - Contributions:
        * 1
        * 2
