@@ -4,6 +4,7 @@
   - <details><summary>Team Rules</summary><p>
 
       - [Commit convention](https://github.com/codestates/pink-devsaurus/wiki/Commit-Convention)
+      - [Branch convention](https://github.com/codestates/pink-devsaurus/wiki/Branch-convention)
     </p></details>
 
 - [기획](#)
