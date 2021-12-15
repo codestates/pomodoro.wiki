@@ -1,3 +1,11 @@
+Team Buglife
+======
+![](https://github.com/exxocism/exxo-file-share/raw/master/Wireframe/buglife.png)
+
+
+```
+- Thug life보다 중요한 Bug life
+```
 <details>
   <summary>김경봉</summary>
 
