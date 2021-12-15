@@ -5,6 +5,7 @@
 
       - [Commit convention](https://github.com/codestates/pink-devsaurus/wiki/Commit-Convention)
       - [Branch convention](https://github.com/codestates/pink-devsaurus/wiki/Branch-convention)
+      - [Lint convention](https://github.com/codestates/pink-devsaurus/wiki/Lint-%EA%B7%9C%EC%B9%99)
     </p></details>
 
 - [기획](#)
