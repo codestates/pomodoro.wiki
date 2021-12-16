@@ -1,3 +1,6 @@
+## gitBook API 문서 링크
+> https://abyulstudy.github.io/pinkdevsaurus/
+
 ## Postman API 문서 링크
 > https://documenter.getpostman.com/view/17974627/UVR7M9AG
 
