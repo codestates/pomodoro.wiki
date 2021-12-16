@@ -4,9 +4,9 @@
 
 ### Front-end tech stacks 
 ![](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=red)
-![](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=purple)
-![](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=green)
+![](https://img.shields.io/badge/css3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![](https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 
 
 ### Back-end tech stacks 
