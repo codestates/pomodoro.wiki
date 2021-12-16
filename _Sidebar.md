@@ -24,6 +24,5 @@
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/UI-Design">UI Design</a></li>
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/Final-App-Screen">Final App View</a></li>
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/API-Documents">API</a></li>
-<li><a href="https://github.com/codestates/pink-devsaurus/wiki/References">기술 레퍼런스</a></li>
 </ul>
 </p></details>
