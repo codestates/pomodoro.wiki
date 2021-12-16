@@ -20,8 +20,6 @@
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/DB-Schema">DB schema</a></li>
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/Architecture-Diagram">Architecture diagram</a></li>
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/Prototype">Prototype</a></li>
-<li><a href="https://github.com/codestates/pink-devsaurus/wiki/Wireframe">Wireframe</a></li>
-<li><a href="https://github.com/codestates/pink-devsaurus/wiki/UI-Design">UI Design</a></li>
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/Final-App-Screen">Final App View</a></li>
 <li><a href="https://github.com/codestates/pink-devsaurus/wiki/API-Documents">API</a></li>
 </ul>
