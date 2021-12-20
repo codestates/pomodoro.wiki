@@ -6,7 +6,7 @@
 
 - PR 제목
 ```
-[Client] / #88 / edit: readme
+Feature/이슈번호-카드제목
 ```
 - PR 본문
 ```
