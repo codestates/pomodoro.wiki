@@ -13,8 +13,13 @@ Team Buglife
     - Position: Frontend
     - Stack: JavaScript, React
     - Contributions:
-       * 1
-       * 2
+       * 1: SR 기획
+       * 2: Header, Footer 컴포넌트 작성
+       * 3: Sidebar 컴포넌트 작성
+       * 4: DropdownMenu 구현
+       * 5: Modal 창 구현
+       * 6: Contents, Content 컴포넌트 작성
+       * 7: axios 서버통신, API 적용
 </details>
 
 <br /> 
