@@ -31,8 +31,14 @@ Team Buglife
     - Position: Frontend
     - Stack: JavaScript(React)
     - Contributions:
-       * 1
-       * 2
+       * 1: `Login` 페이지 작성
+       * 2: `SignUp` 페이지 작성
+       * 3 : `MyPage` 페이지 작성
+       * 4 : `MyQuestions` 페이지 작성
+       * 5 : `MyStatus` 컴포넌트 작성
+       * 6 : `Profile` 컴포넌트 작성
+       * 7 : `DeleteAccountModal` 컴포넌트 작성
+
 </details>
 
 <br /> 
@@ -53,7 +59,7 @@ Team Buglife
        * 7 : 베포 / 프론트엔드 사이트 배포
        * 8 : 백엔드 / `답변채택` 컨트롤러 코드
        * 9 : 백엔드 / `게시물 수정` 컨트롤러 코드 
-       * 19 : 백엔드 / `카테고리 목록 출력` 컨트롤러 코드
+       * 10 : 백엔드 / `카테고리 목록 출력` 컨트롤러 코드
 </details>
 
 <br /> 
