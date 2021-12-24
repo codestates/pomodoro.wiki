@@ -20,6 +20,8 @@ Team Buglife
        * 5: Modal 창 구현
        * 6: Contents, Content 컴포넌트 작성
        * 7: axios 서버통신, API 적용
+       * 8: 유저정보 수정 컨트롤러
+       * 9: 답변글 좋아요 컨트롤러
 </details>
 
 <br /> 
