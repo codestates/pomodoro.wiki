@@ -33,11 +33,11 @@ Team Buglife
     - Contributions:
        * 1: `Login` 페이지 작성
        * 2: `SignUp` 페이지 작성
-       * 3 : `MyPage` 페이지 작성
-       * 4 : `MyQuestions` 페이지 작성
-       * 5 : `MyStatus` 컴포넌트 작성
-       * 6 : `Profile` 컴포넌트 작성
-       * 7 : `DeleteAccountModal` 컴포넌트 작성
+       * 3: `MyPage` 페이지 작성
+       * 4: `MyQuestions` 페이지 작성
+       * 5: `MyStatus` 컴포넌트 작성
+       * 6: `Profile` 컴포넌트 작성
+       * 7: `DeleteAccountModal` 컴포넌트 작성
 
 </details>
 
