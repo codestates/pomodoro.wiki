@@ -24,7 +24,7 @@
 |Commit header 종류|이모지|Commit 타입|설명|
 |-----------|--------------|----------|-------------------|
 |New Feature|✨`:sparkles:`|feat:| 새로운 기능에 대한 커밋 |
-|Fix|🔧&#x1f527;:wrench:`:wrench:`|fix:| 기능 수정에 대한 커밋 |
+|Fix|🔧&#x1f527;:wrench:`:wrench:`|fix:| 기능 수정에 대한 커밋 🔧 |
 |Bug|🐞`:bug:`|bug:| 버그 관련에 대한 커밋 |
 |Working In Process | ⚙`:gear:`|wip:| 진행 중인 사항에 대한 커밋 |
 |Refactor Code|:broom: `:broom:`|refactor:| 코드 문법, 포맷(prettier) 등 리팩토링에 대한 커밋 |
