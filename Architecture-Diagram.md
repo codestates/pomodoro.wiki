@@ -1,6 +1,6 @@
 ## Overview
 
-- [drawio에서 확인하기]()
+- [drawio에서 확인하기](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=FinalProject.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1q4lUUfRCe-BpEBAmBjOOaULicf-GiSdb%26export%3Ddownload)
 
 ### Front-end tech stacks 
 ![](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -22,3 +22,4 @@
 ![](https://img.shields.io/badge/dotenv-172B4D?style=for-the-badge&logo=Confluence&logoColor=yellow)
 
 ### Network Diagram
+![](https://github.com/exxocism/exxo-file-share/raw/master/Wireframe/pomodoro_architecture_01.png)
