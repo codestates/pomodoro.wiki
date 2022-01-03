@@ -5,20 +5,16 @@
 
 [모바일 프로토타입](https://www.figma.com/proto/yMhzVTI8sWYPq4MR7fz1Up/Pomodoro?node-id=17%3A325&scaling=scale-down&page-id=0%3A1&starting-point-node-id=17%3A325)
 
-## 메인페이지
+## 데스크톱 프로토타입
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/rending_page.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/sign_in.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/sign_up.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/mypage.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/userinfo_modify.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/playlist.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/playlist_search.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/pomodoro_timer.PNG)
+![](https://github.com/krim45/img-container/blob/main/pomodoro/desktop/ranking.PNG)
 
-
-## 마이페이지
-
-
-## 로그인
-
-
-## 회원가입
-
-
-## 게시판 글
-
-
-## 로딩페이지
+## 모바일 프로토타입
 
