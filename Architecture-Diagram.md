@@ -1,6 +1,6 @@
 ## Overview
 
-- [drawio에서 확인하기](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=FinalProject.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1q4lUUfRCe-BpEBAmBjOOaULicf-GiSdb%26export%3Ddownload)
+- [drawio에서 확인하기](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Pomodoro.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1bazv-3TqWiDc8owPvP9vY40Yme3bvQxE%26export%3Ddownload)
 
 ### Front-end tech stacks 
 ![](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -29,8 +29,9 @@
 ![](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white)
 ![](https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=NGINX&logoColor=white)
 ![](https://img.shields.io/badge/amazon_EC2-232F3E?style=for-the-badge&logo=Amazon-AWS&logoColor=yellow)
+![](https://img.shields.io/badge/cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 
 
 
 ### Network Diagram
-![](https://github.com/exxocism/exxo-file-share/raw/master/Wireframe/pomodoro_architecture_01.png)
+![](https://github.com/exxocism/exxo-file-share/raw/master/pomodoro_architecture_02.png)
