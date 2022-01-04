@@ -2,6 +2,8 @@
 
 ## LOGO
 
+![](https://github.com/krim45/img-container/blob/main/pomodoro/logo/original.svg)
+
 ```
 pomodoro
 ```
