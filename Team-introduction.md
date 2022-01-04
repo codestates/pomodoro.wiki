@@ -45,9 +45,9 @@ Team Buglife
 <details>
   <summary>최민석</summary>
 
-    - Github ID:
-    - Position:
-    - Stack:
+    - Github ID: kinsng1599
+    - Position: backend
+    - Stack: Javascript (Node.JS)
     - Contributions:
        * 1
        * 2
