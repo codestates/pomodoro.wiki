@@ -1,5 +1,5 @@
 ## erdcloud API 초안 문서 링크
-[ERDCloud 내부 초안 확인](https://www.erdcloud.com/d/DiLJ2sqKShdG9WDmY)
+[ERDCloud 내부 초안 확인](https://www.erdcloud.com/d/3fCvvEZKmADPYQvzB)
 
 ## Postman API 문서 링크
 [Postman에서 확인하기](https://documenter.getpostman.com/view/17974627/UVXbueso)
