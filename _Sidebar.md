@@ -1,8 +1,4 @@
 - [Home](https://github.com/codestates/pomodoro/wiki)
-- Team
-  - [Worklog](https://github.com/codestates/pomodoro/wiki/Team-introduction)
-  - Team Rules</summary><p><ul><li><a href="https://github.com/codestates/pomodoro/wiki/Commit-Convention">Commit convention</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/Branch-convention">Branch convention</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/Lint-%EA%B7%9C%EC%B9%99">Lint convention</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/PR-%ED%98%95%EC%8B%9D">PR type</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/Issue-%ED%98%95%EC%8B%9D">How to issue</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/%EC%9D%B4%EB%A6%84-%EA%B7%9C%EC%B9%99">Name convention</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/Stack-Version">Stack version</a></li></ul></p></details>
-
-
+- [Team](https://github.com/codestates/pomodoro/wiki/Team-Rules)
 
 - Plan<ul><li><a href="https://github.com/codestates/pomodoro/wiki/Requirements">Requirements</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/DB-Schema">DB schema</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/Architecture-Diagram">Architecture diagram</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/Prototype">Prototype</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/API-Documents">API</a></li><li><a href="https://github.com/codestates/pomodoro/wiki/Final-App-Screen">Final App View</a></li></ul></p></details>
