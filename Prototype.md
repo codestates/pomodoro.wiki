@@ -1,5 +1,7 @@
 # Prototype
 
+> 🛠 사용한 툴 : Figma, Illustrator
+
 ## Overview
 [데스크톱 프로토타입](https://www.figma.com/proto/yMhzVTI8sWYPq4MR7fz1Up/Pomodoro?node-id=163%3A360&scaling=scale-down-width&page-id=2%3A2&starting-point-node-id=163%3A360)
 
