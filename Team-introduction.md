@@ -37,7 +37,20 @@ Team Buglife
     - Position: full stack ( backend -> frontend )
     - Stack: Javascript (React, Node.JS)
     - Contributions: 
-       * 1 :
+       * 1 : (front) SearchBar 컴포넌트 
+       * 2 : (front) MusicSelection 페이지
+       * 3 : (front) Musics 컴포넌트
+       * 4 : (front) Metadata 컴포넌트
+       * 5 : (front) Swiper 컴포넌트
+       * 6 : (front) MusicTags 컴포넌트
+       * 7 : (front) 모바일 대응
+       * 8 : (back) 검색, 태그조회 기능 API
+       * 9 : (back) 음악 삭제,순서변경,목록 API
+       * 10 : (back) 플레이리스트 추가, 삭제, 이름변경, 조회 API
+       * 11 : (back) 랭킹확인 API
+       * 12 : (back) 뽀모도로 시작, 종료 API 
+       * 13 : (back) 회원수정, 추가, 탈퇴, 로그인, 정보확인 API 
+       * 14 : (back) 닉네임, 메일 중복확인 API
 </details>
 
 <br /> 
