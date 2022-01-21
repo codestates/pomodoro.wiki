@@ -25,6 +25,7 @@
 - 스크롤에 의한 애니메이션 적용(greensock 사용)
 - Swipe 애니메이션 적용(swiper 사용)
 - 무한 스크롤/페이지네이션 구현
+- OAuth 2.0을 이용한 소셜 로그인
 
 ## Nightmare
 - lighthouse 각 항목 70점 이상 통과 (PWA 제외)
