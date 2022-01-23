@@ -1,5 +1,5 @@
 # DB Schema
-[ERDCloud 바로가기](https://www.erdcloud.com/d/DiLJ2sqKShdG9WDmY)
+[ERDCloud 바로가기](https://www.erdcloud.com/d/edQ595tQ34mabkJXB)
 
 ![](https://github.com/exxocism/exxo-file-share/blob/master/pomodoro_db_2.png?raw=true)
 
