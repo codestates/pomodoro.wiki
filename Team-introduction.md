@@ -11,9 +11,21 @@ Team Buglife
 
     - Github ID: krim45
     - Position: Frontend
-    - Stack: JavaScript, React
-    - Contributions:
-       * 1: 
+    - Stack: HTML, CSS, JavaScript, React, Styled-components, react-router, react-responsive, axios, greensock 
+    - Contributions: 
+       * 1: 공통
+          - react-responsive 를 이용한 반응형 Web 페이지 구현
+          - react-router v6 를 이용한 라우팅 구현
+          - Styled-components 를 이용한 컴포넌트 기반 CSS 작성
+       * 2: 메인 페이지
+          - 스크롤에 위치에 따라 토글되는 Scroll to top 버튼 구현
+          - greensock 을 이용한 스크롤에 의한 애니메이션 구현
+       * 3: 뽀모도로 페이지
+          - svg image를 이용한 타이머 애니메이션 구현
+          - svg image를 이용한 그라데이션 애니메이션 구현
+          - Web 타이머 API를 이용한 타이머 기능 구현
+          - axios를 사용해 뽀모도로 횟수 검증을 위한 통신 구현
+          - Youtube Player API를 이용해 뮤직 플레이어 기능 구현(음악 재생, 정지, 음소거)
 </details>
 
 <br /> 
