@@ -35,9 +35,28 @@ Team Buglife
 
     - Github ID: kaehehehe
     - Position: Frontend
-    - Stack: JavaScript(React)
+    - Stack: HTML, CSS, JavaScript, React, Styled-components, react-router axios,
     - Contributions:
-       * 1: 
+       * 1: 공통
+          - react-responsive 를 이용한 반응형 Web 페이지 구현
+          - react-router v6 를 이용한 라우팅 구현
+          - Styled-components 를 이용한 컴포넌트 기반 CSS 작성
+       * 2: 회원 가입 / 로그인
+          - 닉네임, 메일 주소 중복 확인
+          - 닉네임, 메일 주소, 비밀번호 유효성 검사
+          - 비밀번호 찾기
+          - 사용자 편의성 증진 기능 : 입력란 자동 포커싱, 엔터키로 버튼 활성화
+       * 3: 마이페이지
+          - 플레이리스트 이름 수정 및 삭제 기능 구현
+          - 비밀번호 변경 기능 구현
+          - 회원 탈퇴 기능 구현
+       * 4: 랭킹
+          - 랭킹페이지에 상위 20위까지 출력되도록 구현
+          - 로그인 시 유저 랭킹까지 표시되도록 구현
+       * 5: 모달
+          - 본인 인증 모달: 모달창 반복 출력 지양
+          - 사용자 편의성 증진 기능 : 확인 버튼 대신 아무데나 눌러도 모달창 닫히도록 구현 
+ 
 </details>
 
 <br /> 
